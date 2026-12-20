@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# i3T4AN (Ethan Blair)
+# Project: Kali_Linux_MCP
+# File: Kali_Linux_Server.py
+# First tracked: 2025-09-18
+
 import argparse
 import json
 import logging
